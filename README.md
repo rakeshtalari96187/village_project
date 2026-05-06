@@ -35,6 +35,20 @@ npm run start:dev
 - `PATCH /api/users/:id` - update user partially
 - `PUT /api/users/:id` - replace user
 
+## Usage Examples
+### Login
+```bash
+curl -X POST http://127.0.0.1:5000/login \
+  -H "Content-Type: application/json" \
+  -d '{"user_name":"Rakesh","password":"rakesh123"}'
+```
+
+### Products
+```bash
+curl http://127.0.0.1:5000/api/products
+curl http://127.0.0.1:5000/api/products/1
+```
+
 ## Notes
 - `express-validator` is used in `src/routes/users.mjs`.
 - MongoDB connection is optional for the app to start, but some features may depend on it.
